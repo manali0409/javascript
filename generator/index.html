@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="generator.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <script src="gen.js"></script>
+</head>
+<body>
+    <div class="main">
+        <div class="container">
+            <div class="m1">
+                <h2>Invoice</h2>
+            </div>
+            <div class="m2">
+                <div class="box">
+                <p style="font-weight: bold; font-size: 20px;"> customer Name:</p>
+                <div class="t1">
+                <input type="text" id="cname" placeholder="Enter customer name">
+                </div>
+            </div>
+            <div class="box">
+                <p style="font-weight: bold; font-size: 20px;">Product Type:</p>
+                 <input type="text" id="ptype" placeholder="e.g. Electronics">
+                 </div>
+            <div class="box">
+                <p style="font-weight: bold; font-size: 20px;">Product name:</p>
+                <input type="text" id="pname" placeholder="e.g. mobile phone">
+            </div>
+            <div class="box">
+                <p style="font-weight: bold; font-size: 20px;">Product quantity:</p>
+                <input type="text" id="pq" placeholder="e.g. 2">
+            </div>
+            <div class="box">
+                <p style="font-weight: bold; font-size: 20px;">product prize(₹):</p>
+                <input type="text" id="pprize" placeholder="e.g. 15000">
+
+            </div>
+            <div class="box">
+                <p style="font-weight: bold; font-size: 20px;">CGST(₹):</p>
+                <input type="text" id="cgst" placeholder="e.g 900">
+            </div>
+            <div class="box">
+                <p style="font-weight: bold; font-size: 20px;">SGST(₹):</p>
+                <input type="text" id="sgst" placeholder="e.g 900">
+            </div>
+            </div>
+             <div class="btn">
+                <input type="button" onclick="invoicegenrate()" value="download Invoice">
+            </div>
+
+        </div>
+    </div>
+    
+</body>
+</html>

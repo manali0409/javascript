@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="calculator.css">
+    <script src="cal.js"></script>
+</head>
+<body>
+    <div class="container">
+    <table>
+        <tr>
+    <td colspan="3"><input type="text" id="result" class="screen" style="text-align: right;"></td>
+    <td>
+     <input type="button" value="C" onclick="clearScreen()" class="clear">
+    </td>
+    </tr>
+</table>
+
+    <div class="key">
+        <input type="button"  value="7" class="button" onclick="display(7)">
+        <input type="button" value="8" class="button" onclick="display(8)">
+        <input type="button" value="9" class="button" onclick="display(9)">
+        <input type="button" value="/" class="operator" onclick="display('/')" style="color: black;">
+        <input type="button" value="4" class="button" onclick="display(4)">
+        <input type="button" value="5" class="button" onclick="display(5)">
+        <input type="button" value="6" class="button" onclick="display(6)">
+        <input type="button" value="*" class="operator" onclick="display('*')" style="color: black;">
+        <input type="button" value="1" class="button" onclick="display(1)">
+        <input type="button" value="2" class="button" onclick="display(2)">
+        <input type="button" value="3" class="button" onclick="display(3)">
+        <input type="button" value="-" class="operator" onclick="display('-')" style="color: black;">
+        <input type="button" value="0" class="button" onclick="display(0)">
+        <input type="button" value="." class="operator" onclick="display('.')" style="color: black;">
+        <input type="button" value="=" class="operator" onclick="solve()w" style="color: black;">
+        <input type="button" value="+" class="operator" onclick="display('+')" style="color: black;">
+    </div>
+    </div>
+
+    
+</body>
+</html>

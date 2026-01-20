@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="budget.css">
+    <script src="budget.js"></script>
+</head>
+<body>
+    <div class="main">
+        <div class="m1">
+            <div class="container">
+                <div class="b1">
+                <p>Expense Tracker</p>
+            </div>
+        
+        <div class="f1">
+            <p>YOUR BALANCE</p>
+            <span style="font-size: 25px;" id="total">00</span>
+        </div>
+
+        <div class="f2">
+            <div class="i1">
+                <p>INCOME</p>
+                <span style="color: green;" id="in">00</span>
+            </div>
+            <div class="e1">
+                <p>EXPENSE</p>
+                <span style="color: red;" id="ex">00</span>
+            </div>
+        </div>
+            <div class="f3">
+                <h2 style="margin-top: 15px; margin-bottom: 70px;">HISTORY</h2>
+                <ul id="list">
+
+                </ul>
+                
+            </div>
+            <div class="f4">
+                <p style="font-size: 15px; margin-right: 80px;font-weight: bold; ">Add new transaction</p>
+            </div>
+            <div class="box1">
+                <p>Name</p>
+                <input type="text" id="name" placeholder="Enter name of transaction">
+            </div>
+            <div class="box1">
+                <p>Amount</p>
+                <input type="text" id="amount" placeholder="Enter amount">
+            </div>
+            </div>
+
+            <div class="btn">
+                <input type="button" onclick="BT()" value="Add Transaction">
+            </div>
+
+
+    </div>
+    </div>
+    
+</body>
+</html>
